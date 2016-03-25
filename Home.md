@@ -2,7 +2,7 @@ Welcome to the Winnitron wiki!
 
 # INSTALLATION
 
-Installing the launcher is as easy as unzipping to a folder on your Windows machine.  The launcher will run, but you need to do some setting up before you can start launching games.  Your games will also need to conform to a few simple rules.
+Installing the launcher is as easy as unzipping to a folder on your Windows machine.  The launcher will run, but you need to do some setting up before you can start launching games.
 
 ## PLAYLISTS & GAMES
 
