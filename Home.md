@@ -10,12 +10,11 @@ Under the winnitron_data subfolder, you'll find a Playlists folder.  A playlist 
 
 To make a new playlist, just create a new folder in the Playlists folder with the name you want to appear in the launcher.
 
-Make sure the games you want to add follows the guidlines posted here http://forum.winnitron.com/t/technical-requirements-for-winnitron-games/80
+Make sure the games you want to add follows the guidlines posted here: https://github.com/winnitron/WinnitronLauncher/wiki/Requirements-for-Winnitron-Games
 
-For the launcher to recognize your games, you need to name your game folder, game exe, and game screenshot (currently at 1024x768) exactly the same or the launcher will not reconize it.  
+For the launcher to recognize your games, you need to name your game folder, game exe, and game screenshot (currently at 1024x768) exactly the same or the launcher will not recognize it.  
 
 Example of a structure below.
-
 
 
 Playlists
@@ -33,5 +32,7 @@ Playlists
 |-|-|-My Game 2.exe
 
 |-|-|-My Game 2.png
+
+
 
 Good luck!
