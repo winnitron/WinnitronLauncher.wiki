@@ -34,7 +34,7 @@ We've changed the keyboard layout to accept up to 4 players with each player hav
 
 ### Player Keys
 
-![Winnitron Keyboard Layout](http://i.imgur.com/fDF8aXt.png)
+![Winnitron Keyboard Layout](http://i.imgur.com/N3tYVPs.png)
 
 | Player   | Movement      | Button 1   | Button 2   |
 |----------|---------------|------------|------------|
