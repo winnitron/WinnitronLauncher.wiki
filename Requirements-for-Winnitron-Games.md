@@ -30,25 +30,26 @@ Your game executable, your game folder, and your screenshot should all have the 
 e.g. if you're game is called "Super_Crate_Box.exe", make a PNG named "Super_Crate_Box.png" and all your assets are in a folder named "Super_Crate_Box"
 
 ##Controls
-The standard layout for the Winnitron is two control sticks, two buttons per stick, and a back button. We hope to support different layouts in the future (i.e. 4-player machines or 3 buttons per player) using a game tagging system, but for now this is the current standard layout.
+We've changed the keyboard layout to accept up to 4 players with each player having 2 buttons each.  We've found games are most accessible for players with this layout and simplest for developers. If you need more buttons, it could be your game is too complex for a casual arcade setting stuck_out_tongue_winking_eye
 
-We've found games are most accessible for players with this layout and simplest for developers. If you need more buttons, it could be your game is too complex for a casual arcade setting stuck_out_tongue_winking_eye
+### Player Keys
 
-Player 1 (also use for navigating Menus)
+![Winnitron Keyboard Layout](http://i.imgur.com/fDF8aXt.png)
 
-Movement - Arrow Keys
-Button 1 - Z
-Button 2 - X
+| Player   | Movement      | Button 1   | Button 2   |
+|----------|---------------|------------|------------|
+| 1        | Arrow Keys    | .          | /          |
+| 2        | WASD          | `          | 1          |
+| 3        | IJKL          | G          | H          |
+| 4        | Numpad 8456   | Numpad 1   | Numpad 2   |
 
-Player 2
 
-Movement - IJKL
-Button 1 - N
-Button 2 - M
+### Other Keys
 
-Back Button
-
-Mapped to ESC key
+| Key           | Action        |
+|---------------|---------------|
+| ESC           | Back/Home     |
+| Return        | Force Sync    |
 
 ##Game Design for a Casual Arcade Experience
 The Winnitron was originally made to be a casual arcade experience, something placed in a local venue where people can walk up to it and freely disscover and play games from people all around the world. This is why there is only 2 buttons per player, to keep things approachable and unintimidating to people who normally wouldn't play arcade games or indie games.
