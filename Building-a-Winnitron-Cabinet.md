@@ -46,20 +46,3 @@ Any modern decent computer should be able to handle the launcher or any of the i
 The standard Winnitron uses 1 stick, 2 buttons per player, plus a home button. It supports minimum 2 players. Total = 2 sticks + 4 player buttons + 1 home button.
 
 Custom Winnitrons can do whatever they want for controls. We're working on adding filters to the launcher software to hide/show games based on which Winnitrons they support.
-
-##Winnitron KEYBOARD MAPPINGS
-
-You can get arcade parts from various websites, but the Winnitron 1000 and the Halifaxmachine got parts from Ultimarc5. The iPAC is what converts joystick input into keyboard commands via USB and you'll definately want this or something similar.
-
-When setting up your iPAC or whatever controller you're using to drive the control panel, you need to ensure that the joysticks and buttons are mapped to the following keys:
-
-Player 1
-Directions: Left Arrow, Right Arrow, Up Arrow, Down Arrow
-Buttons: Z, X
-
-Player 2
-Directions: J (left), K (down), I (up), L (right)
-Buttons: N, M
-
-BACK BUTTON: 1
-We will be posting how to set up your Winnitron launcher in the developers category.
