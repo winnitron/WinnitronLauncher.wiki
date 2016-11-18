@@ -2,6 +2,12 @@
 
 [Building a Winnitron](https://github.com/winnitron/WinnitronLauncher/wiki/Building-a-Winnitron-Cabinet)
 
+[Installing the Winnitron Launcher](https://github.com/winnitron/WinnitronLauncher/wiki/Installing-the-Winnitron-Launcher)
+
+* Using the Launcher Locally
+
+* Using the Launcher with the Network
+
 [Game Design for Arcades](https://github.com/winnitron/WinnitronLauncher/wiki/Game-Design-for-an-Arcade-Experience)
 
 [Requirements for Winnitron Games](https://github.com/winnitron/WinnitronLauncher/wiki/Requirements-for-Winnitron-Games)
