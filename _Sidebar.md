@@ -2,7 +2,7 @@
 
 [Building a Winnitron](https://github.com/winnitron/WinnitronLauncher/wiki/Building-a-Winnitron-Cabinet)
 
-[Installing the Winnitron Launcher](https://github.com/winnitron/WinnitronLauncher/wiki/Installing-the-Winnitron-Launcher)
+Installing the Winnitron Launcher
 
 * Using the Launcher Locally
 
