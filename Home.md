@@ -25,5 +25,5 @@ The Network is based on the concept of playlists, which is a collection of games
 Since this is a volunteer side-project for us, we are using [/r/winnitron](http://www.reddit.com/r/winnitron) as our forums right now as it's free hosting and a lot of the administrative stuff is taken care for us and we're thinking that most people will have accounts for it already.  We could be wrong, please let us know!
 
 ## Contact Us
-Marlon Wiebe - [@mr_m_wiebe](https://twitter.com/mr_m_wiebe)
+Marlon Wiebe - [@mr_m_wiebe](https://twitter.com/mr_m_wiebe)</br>
 Aaron Klaassen - [@aklaassen](https://twitter.com/aaronklaassen)
