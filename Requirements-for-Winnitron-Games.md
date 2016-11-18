@@ -50,6 +50,4 @@ We've changed the keyboard layout to accept up to 4 players with each player hav
 | Return        | Force Sync (WARNING: used by Winnitron!  Do not use!)   |
 
 ##Game Design for a Casual Arcade Experience
-The Winnitron was originally made to be a casual arcade experience, something placed in a local venue where people can walk up to it and freely disscover and play games from people all around the world. This is why there is only 2 buttons per player, to keep things approachable and unintimidating to people who normally wouldn't play arcade games or indie games.
-
-This is obviously a very subjective category, and I'm not saying I'm a guru in game design, but it seems that there are a few key things to keep in mind when making your game for the Winnitron or an arcade game in general.  Check out more on that [here](https://github.com/winnitron/WinnitronLauncher/wiki/Game-Design-for-an-Arcade-Experience).
+This is totally subjective, but there are a few game designs and tips we've discovered that work well on arcade machines.  Check out more on that [here](https://github.com/winnitron/WinnitronLauncher/wiki/Game-Design-for-an-Arcade-Experience).
