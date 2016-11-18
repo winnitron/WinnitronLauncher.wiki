@@ -22,12 +22,10 @@ If you want to add in a confirmation box when players hit the back button while 
 
 Once the game quits, the launcher will automatically go back to the launcher.
 
-##Screenshot & Folder Structure
-In order to get your game's screenshot up on the launcher just make sure you have a PNG file that's 1024x768 (for now) that's named the same as your executable and save it in the root of your game folder.
+##Folder Structure
+The easiest way to make sure your game gets recognized properly is by making a user account and uploading it to the Winnitron Network and making sure the game has an executable and at least one screenshot.
 
-Your game executable, your game folder, and your screenshot should all have the same name.
-
-e.g. if you're game is called "Super_Crate_Box.exe", make a PNG named "Super_Crate_Box.png" and all your assets are in a folder named "Super_Crate_Box"
+If you're making this to be put on a local machine, you'll just need to include [this JSON file](https://gist.github.com/mrmwiebe/3078a7f0a6e61047c2280150c275c63b) with some information about your game.  Again, you will need at least one screenshot and one executable with case-sensitive names in the JSON file.
 
 ##Controls
 We've changed the keyboard layout to accept up to 4 players with each player having 2 buttons each.  We've found games are most accessible for players with this layout and simplest for developers. If you need more buttons, it could be your game is too complex for a casual arcade setting stuck_out_tongue_winking_eye
@@ -44,33 +42,14 @@ We've changed the keyboard layout to accept up to 4 players with each player hav
 | 4        | Numpad 8456   | Numpad 1   | Numpad 2   |
 
 
-### Other Keys
+### Other 
 
 | Key           | Action        |
 |---------------|---------------|
-| ESC           | Back/Home     |
-| Return        | Force Sync    |
+| ESC           | Back/Home/Quit     |
+| Return        | Force Sync (WARNING: used by Winnitron!  Do not use!)   |
 
 ##Game Design for a Casual Arcade Experience
 The Winnitron was originally made to be a casual arcade experience, something placed in a local venue where people can walk up to it and freely disscover and play games from people all around the world. This is why there is only 2 buttons per player, to keep things approachable and unintimidating to people who normally wouldn't play arcade games or indie games.
 
-This is obviously a very subjective category, and I'm not saying I'm a guru in game design, but it seems that there are a few key things to keep in mind when making your game for the Winnitron or an arcade game in general:
-
-###Short play sessions
-
-The Winnitron is intended to be free-to-play, so if you make your game sessions last 30mins, people could potentially keep playing non-stop while people wait behind them.
-
-A good rule of thumb is to have your game sessions last max 3 mins as people will be more likely to let others play when a round is finished.
-
-###Immediate controls
-
-When you approach an arcade machine you don't want to have to read a bunch of instructions on how to play, you just want to be able to push the joystick and hit buttons and make things happen on screen. The more immediate the visual feedback is on-screen, the quicker it is for new players to learn and get into your game. This is why top down shoot-em-ups are popular arcade games, each button press, each move of the joystick is easily deciphered within a few seconds.
-
-###Skill-based
-
-It seems that making your game skill based will keep players coming back to your game for more. They just need to beat that highscore, or figure out a new tactic to beat their friend who always seems to have an edge.
-
-##Official Winnitron Playlist
-When you post your game in the Games Showcase, and it adheres to the above specifications, and is of exceptional quality/polish, we will add your game to the Official Winnitron Playlist which will ship with standard Winnitron Launcher install and sync with all future Winnitrons.
-
-We want these games to be inspiration for new devs on how to properly create a good game for a casual arcade experience.
+This is obviously a very subjective category, and I'm not saying I'm a guru in game design, but it seems that there are a few key things to keep in mind when making your game for the Winnitron or an arcade game in general.  Check out more on that [here](https://github.com/winnitron/WinnitronLauncher/wiki/Game-Design-for-an-Arcade-Experience).
