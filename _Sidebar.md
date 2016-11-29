@@ -4,6 +4,8 @@
 
 Installing the Winnitron Launcher
 
+Managing your Games
+
 * Using the Launcher Locally
 
 * Using the Launcher with the Network
