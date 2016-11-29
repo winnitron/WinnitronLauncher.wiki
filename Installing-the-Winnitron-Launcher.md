@@ -8,10 +8,10 @@ We suggest this primarily because the Winnitron is usually a standalone machine 
 
 You can unzip it to another folder, if you do this, make sure you go into <Your Winnitron Folder>/WINNITRON_Data/Options and edit the winnitron_options.json and update where the folders are.
 
-## Game Playlists
+## Set Winnitron to run on startup
 
-The Winnitron functions on a concept of game playlists.  This is basically a folder containing a collection of games.  The basic folder structure is shown below
+TO BE WRITTEN
 
-![](http://i.imgur.com/stxDOqR.png)
+## Getting some Games on your Winnitron
 
-You can create your own folder structure in this vein, or use the Winnitron Network to download and sync your games.
+That's pretty much it in terms of getting your launcher running, to start getting some games on there, please check out how to [manage your games](https://github.com/winnitron/WinnitronLauncher/wiki/Managing-Your-Games) for further help.
