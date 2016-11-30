@@ -25,7 +25,13 @@ Once the game quits, the launcher will automatically go back to the launcher.
 ##Folder Structure
 The easiest way to make sure your game gets recognized properly is by making a user account and uploading it to the Winnitron Network and making sure the game has an executable and at least one screenshot.
 
+### For Locally Managed Winnitron
+
 If you're making this to be put on a local machine, you'll just need to include [this JSON file](https://gist.github.com/mrmwiebe/d76fc56c8f9215f5b29c6f1319aadd92) with some information about your game.  Again, you will need at least one screenshot and one executable with case-sensitive names in the JSON file.
+
+### Using Winnitron Network
+
+When you upload your game to the [Winnitron Network](http://network.winnitron.com), the metadata process is done for you and things are a bit more drag and drop.
 
 ##Controls
 We've changed the keyboard layout to accept up to 4 players with each player having 2 buttons each.  We've found games are most accessible for players with this layout and simplest for developers. If you need more buttons, it could be your game is too complex for a casual arcade setting stuck_out_tongue_winking_eye
