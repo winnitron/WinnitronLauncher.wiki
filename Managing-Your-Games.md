@@ -20,4 +20,4 @@ To add a game, just make a folder within a playlist folder with at least one ima
 
 ## Using the Winnitron Network
 
-This is where the magic happens.  Go sign up for an account at network.winnitron.com and request a builder's account by contacting us (info in the wiki footer) and showing that you have a .  
+This is where the magic happens.  Go sign up for an account at [network.winnitron.com](http://network.winnitron.com) and request a builder's account by contacting us (info in the wiki footer).
