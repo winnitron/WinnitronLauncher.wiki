@@ -8,7 +8,15 @@ There's no limit to how many playlists or games you can have at a time, but even
 
 ## Using the Winnitron Launcher Locally
 
-TO BE WRITTEN
+To use the Winnitron launcher locally, you just need to have the proper folder structure in place.
+
+### Adding a Playlist
+
+To make a new playlist, just add a folder under "UserData > Playlists".  Each folder is considered it's own playlist, but make sure you have at least one valid game or else the Winnitron launcher may not work.
+
+### Adding a Game
+
+To add a game, just make a folder within a playlist folder with at least one image file and an executable.  You then need to add in this [metadata file](https://gist.github.com/mrmwiebe/d76fc56c8f9215f5b29c6f1319aadd92) to the root of your game folder and change the info to match your game.
 
 ## Using the Winnitron Network
 
