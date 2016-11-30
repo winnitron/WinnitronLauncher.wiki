@@ -6,17 +6,17 @@ The new Winnitron launcher will use a back button instead of a home button, each
 
 This way we've found it's simpler to implement on the launcher side of things, and it also gives the game developers a little freedom on how to implement it. But each game will need to make sure to utilize it properly or it won't make it onto any of the Official Winnitron Playlists.
 
-Required: ESC to Quit
+### Required: ESC to Quit
 
 The back button will be mapped to the ESC key on a keyboard, so you need to absolutely make sure your game will quit when the ESC key is hit.
 
-Optional: ESC as Back Button
+### Optional: ESC as Back Button
 
 Optionally, you can make the ESC key operate like a back button. So, if players are currently playing a game and they hit the back button, it takes them back to your game's main menu. Press it again and it quits the game.
 
 You are not limited to how many of these layers your game will have, but the more you have, chances are greater that it will be frustrating to the player and they may not play your game again. So the fewer times players need to press ESC to get back to the Winnitron Launcher the better.
 
-Optional: Confirmation after back button pressed
+### Optional: Confirmation after back button pressed
 
 If you want to add in a confirmation box when players hit the back button while in game, e.g. "Are you sure you want to quit to main menu?", make sure that you can select it via Player 1 controls and confirm with Button 1.
 
