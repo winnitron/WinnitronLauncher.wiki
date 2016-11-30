@@ -1,5 +1,5 @@
 ## Operating System
-For now, the we've been running Winnitron under Windows 7 so make sure your build is for Windows. We're hoping to support other platforms soon, but most people build for Windows anyways, so we figured that would be the best place to start.
+For now, the we've been running Winnitron under Windows 7, 8, or 10 so make sure your build is for Windows. We're hoping to support other platforms soon, but most people build for Windows anyways, so we figured that would be the best place to start.
 
 ##Back Button
 The new Winnitron launcher will use a back button instead of a home button, each press of the back button bringing the players out of the game they're playing and closer to the main Winnitron Launcher Menu.
