@@ -10,7 +10,7 @@
 
 * Using the Launcher with the Network
 
-[Adding your game to the Network](https://github.com/winnitron/WinnitronLauncher/wiki/Getting-your-game-on-the-Network)
+[Adding your game to the Network](https://github.com/winnitron/WinnitronLauncher/wiki/Adding-your-game-to-the-Network)
 
 [Game Design for Arcades](https://github.com/winnitron/WinnitronLauncher/wiki/Game-Design-for-an-Arcade-Experience)
 
