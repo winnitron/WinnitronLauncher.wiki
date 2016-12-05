@@ -1,3 +1,9 @@
+## Video Tutorial
+
+Click the image below to watch a tutorial on how to install the Launcher and hook in the Winnitron Network.  Otherwise keep reading for a text version.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/PxQmOjasGYI/0.jpg)](https://www.youtube.com/watch?v=PxQmOjasGYI)
+
 ## Download and Install the Launcher
 
 After downloading the latest release on the GitHub releases page, unzip the contents to the root of your computer at c:/WINNITRON
