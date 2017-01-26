@@ -16,7 +16,7 @@ To make a new playlist, just add a folder under your playlists folder (the defau
 
 ### Adding a Game
 
-To add a game, just make a folder within a playlist folder with at least one image file and an executable.  You then need to add in this [metadata file](https://gist.github.com/mrmwiebe/d76fc56c8f9215f5b29c6f1319aadd92) to the root of your game folder and change the info to match your game.
+To add a game, just make a folder within a playlist folder with at least one image file and an executable.  You then need to add in [this metadata file](https://gist.github.com/mrmwiebe/d76fc56c8f9215f5b29c6f1319aadd92) to the root of your game folder and change the info to match your game.
 
 ## Using the Winnitron Network
 
