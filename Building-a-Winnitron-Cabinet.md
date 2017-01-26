@@ -61,5 +61,3 @@ Our new Winnitron control scheme is be more flexible than it was, as it supports
 For details on how to map keys to buttons, see the ['Controls' section in 'Requirements for Winnitron Games'](https://github.com/winnitron/WinnitronLauncher/wiki/Requirements-for-Winnitron-Games#user-content-controls).
 
 There are plans in the works to make this more customizable, but that's still a work in progress.
-
-For more help and to ask the community, check out [/r/winnitron](http://www.reddit.com/r/winnitron)!
