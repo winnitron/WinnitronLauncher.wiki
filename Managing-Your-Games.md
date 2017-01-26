@@ -2,7 +2,7 @@
 
 The Winnitron functions on a concept of game playlists. This is basically a folder containing a collection of games. The basic folder structure is shown below:
 
-![](http://i.imgur.com/stxDOqR.png)
+![example folder structure](http://i.imgur.com/stxDOqR.png)
 
 There's no limit to how many playlists or games you can have at a time, but eventually your computer will run out of resources and having too much on there will be hard to navigate.
 
