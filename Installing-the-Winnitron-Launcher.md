@@ -1,18 +1,12 @@
-## Video Tutorial
-
-Click the image below to watch a tutorial on how to install the Launcher and hook in the Winnitron Network.  Otherwise keep reading for a text version.
-
-[![Installation video tutorial](https://img.youtube.com/vi/PxQmOjasGYI/0.jpg)](https://www.youtube.com/watch?v=PxQmOjasGYI)
-
 ## Download and Install the Launcher
 
-After downloading the latest release on the GitHub releases page, unzip the contents to the root of your computer at C:/WINNITRON
+After downloading the latest release on [the GitHub releases page](https://github.com/winnitron/WinnitronLauncher/releases), unzip the contents to `C:\`.
 
-We suggest this primarily because the Winnitron is usually a standalone machine in an arcade box so having something on the root of the hard drive isn't going to mess up your tidy computer structure.
+We suggest this primarily because the Winnitron is usually a standalone machine in an arcade box so having something on the root of the hard drive isn't going to mess up your tidy computer structure. The included configuration files have this setup, but you can change them if you want:
 
 ### Installing to Custom Path
 
-You can unzip it to another folder, if you do this, make sure you go into <Your Winnitron Folder>/WINNITRON_Data/Options and edit the `winnitron_options.json` and update where the folders are.
+You can unzip it to another folder, if you do this, make sure you go into <Your Winnitron Folder>/WINNITRON_UserData/Options and edit the `winnitron_options.json` and update where the folders are.
 
 ## Set Winnitron to run on startup
 
