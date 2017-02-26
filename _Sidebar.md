@@ -16,4 +16,8 @@
 
 [Requirements for Winnitron Games](https://github.com/winnitron/WinnitronLauncher/wiki/Requirements-for-Winnitron-Games)
 
+* Controls
+
+* PICO8
+
 [FAQ](https://github.com/winnitron/WinnitronLauncher/wiki/FAQ)
