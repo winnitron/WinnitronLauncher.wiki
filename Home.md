@@ -2,7 +2,7 @@
 
 Thanks for your interest in the Winnitron Network!
 
-The Winnitron project is intended to to help indie game developers and communities who are interested in showcasing their games in public arcade cabinets around the world.  The Winnitron is made up of three parts: your arcade cabinet, The Winnitron Launcher, and [the Winnitron Network](http://network.winnitron.com/).
+The Winnitron project is intended to to help indie game developers and communities who are interested in showcasing their games in public arcade cabinets around the world.  The Winnitron is made up of three parts: your arcade cabinet, the [Winnitron Launcher](https://github.com/winnitron/WinnitronLauncher/releases), and [the Winnitron Network](http://network.winnitron.com/).
 
 ## Your Arcade Cabinet
 
