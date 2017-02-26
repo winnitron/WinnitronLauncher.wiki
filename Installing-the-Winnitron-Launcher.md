@@ -6,7 +6,10 @@ We suggest this primarily because the Winnitron is usually a standalone machine 
 
 ### Installing to Custom Path
 
-You can unzip it to another folder, if you do this, make sure you go into <Your Winnitron Folder>/WINNITRON_UserData/Options and edit the `winnitron_options.json` and update where the folders are.
+You can unzip it to another folder, if you do this, there are two text files you have to update:
+
+* `WINNITRON/WINNITRON_Data/Options/winnitron_userdata_path.json` Change this value to the location of your `WINNITRON_UserData` folder.
+* `WINNITRON_UserData/Options/winnitron_options.json` Update the values in the `folders` section.
 
 ## Set Winnitron to run on startup
 
