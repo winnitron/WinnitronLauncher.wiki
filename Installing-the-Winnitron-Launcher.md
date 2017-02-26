@@ -11,9 +11,19 @@ You can unzip it to another folder, if you do this, there are two text files you
 * `WINNITRON/WINNITRON_Data/Options/winnitron_userdata_path.json` Change this value to the location of your `WINNITRON_UserData` folder.
 * `WINNITRON_UserData/Options/winnitron_options.json` Update the values in the `folders` section.
 
-## Set Winnitron to run on startup
+## Winnitron Network configuration
 
-We recommend this in case your Winnitron is sitting in a public setting - ideally someone should be able to (if all else fails) hard-reset the machine and have it boot up all the way to the Launcher on its own. How to do this *exactly* will depend on your BIOS (power recovery settings) the version of Windows you're running.
+If you're going to be connecting your Winnitron to the Network (seems an obvious choice!) there are a few easy steps that are fun for the whole family:
+
+* Sign up at http://network.winnitron.com
+* Register your arcade machine
+* On your machine's page, there's an API key.
+* Copy that into `WINNITRON_UserData/Options/winnitron_options.json` under `sync -> api_key`
+* Change the `sync -> type` value from `"none"` to `"network"`
+  - valid values for this field are:
+    - `network` Sync games from the Winnitron Network when the Launcher starts.
+    - `none` Do not perform the sync.
+    - `daily` Perform the sync at the specified under `DailySyncTime`
 
 ## Getting some games on your Winnitron
 
