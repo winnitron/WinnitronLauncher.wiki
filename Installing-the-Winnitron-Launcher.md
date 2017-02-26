@@ -26,4 +26,4 @@ That's pretty much it in terms of getting your Launcher running, to start gettin
 
 The Winnitron now has easy PICO8 launching support!  In order to get it to work you need to download NWJS.exe and put it in the "WINNITRON_UserData/Options/Pico8" folder after you extract the .zip file.
 
-For your PICO8 games, you must run EXPORT <your game>.html and place the .html file and the .js file into it's own folder and then place it into a Playlist folder of your choice.  For more info on how to get games running on your Winnitron, see (Managing Your Games)[https://github.com/winnitron/WinnitronLauncher/wiki/Managing-Your-Games].
+For your PICO8 games, you must run EXPORT <your game>.html and place the .html file and the .js file into it's own folder and then place it into a Playlist folder of your choice.  For more info on how to get games running on your Winnitron, see [Managing Your Games](https://github.com/winnitron/WinnitronLauncher/wiki/Managing-Your-Games).
