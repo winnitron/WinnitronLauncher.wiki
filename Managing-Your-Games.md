@@ -12,7 +12,17 @@ To use the Winnitron launcher locally, you just need to have the proper folder s
 
 ### Adding a Playlist
 
-To make a new playlist, just add a folder under your playlists folder (the default is `UserData > Playlists`).  Each folder is considered its own playlist, but make sure you have at least one valid game or else the Winnitron launcher may not work.
+To make a new playlist, just add a folder under your playlists folder (the default is `WINNITRON_UserData > Playlists`). The Launcher's sync will ignore any playlist folders that begin with an underscore, so for example:
+
+```
+WINNITRON_UserData
+  Playlists
+    Official Winnitron
+    _My Local Playlist
+      A Game
+      Another Game
+      Yet Another Game
+```
 
 ### Adding a Game
 
