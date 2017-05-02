@@ -18,7 +18,7 @@ If you're going to be connecting your Winnitron to the Network (seems an obvious
 * Sign up at http://network.winnitron.com
 * Register your arcade machine
 * On your machine's page, there's an API key.
-* Copy that into `WINNITRON_UserData/Options/winnitron_options.json` under `sync -> api_key`
+* Copy that into `WINNITRON_UserData/Options/winnitron_options.json` under `sync -> apiKey`
 * Change the `sync -> type` value from `"none"` to `"network"`
   - valid values for this field are:
     - `network` Sync games from the Winnitron Network when the Launcher starts.
