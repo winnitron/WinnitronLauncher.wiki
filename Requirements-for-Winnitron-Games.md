@@ -47,7 +47,13 @@ Again, if you're uploading your game to the website, you don't need this step be
 
 ## Controls
 
-We've changed the keyboard layout to accept up to 4 players with each player having 2 buttons each.  We've found games are most accessible for players with this layout and simplest for developers. If you need more buttons, it could be your game is too complex for a casual arcade setting 😜
+Each player on a Winnitron gets a joystick and two buttons (if you need more buttons, it could be your game is too complex for a casual arcade setting 😜), and there are both 2- and 4-player Winnitrons in the world. **Key bindings for the controls are completely configurable** as part of [the website](http://network.winnitron.com/) submission process, but we do supply a default setup:
+
+### One unconfigurable requirement:
+
+| Key           | Action        |
+|---------------|---------------|
+| ESC           | Back/Home/Quit |
 
 ### Player Keys
 
@@ -61,12 +67,6 @@ We've changed the keyboard layout to accept up to 4 players with each player hav
 | 4        | Numpad 8456   | Numpad 1   | Numpad 2   |
 
 
-### Other 
-
-| Key           | Action        |
-|---------------|---------------|
-| ESC           | Back/Home/Quit     |
-| Return        | Force Sync (WARNING: used by Winnitron!  Do not use!)   |
 
 ## Game Design for a Casual Arcade Experience
 
