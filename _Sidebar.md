@@ -18,6 +18,4 @@
 
 * Controls & Keybindings
 
-* PICO8
-
 [FAQ](https://github.com/winnitron/WinnitronLauncher/wiki/FAQ)
