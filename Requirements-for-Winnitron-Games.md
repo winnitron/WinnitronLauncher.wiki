@@ -1,6 +1,6 @@
 ## Operating System
 
-For now, the we've been running Winnitron under Windows 7, 8, or 10 so make sure your build is for Windows. We're hoping to support other platforms soon, but most people build for Windows anyways, so we figured that would be the best place to start.
+For now, the we've been running Winnitrons under Windows 7, 8, or 10 so make sure your build is for Windows. We're hoping to support other platforms soon, but most people build for Windows anyways, so we figured that would be the best place to start.
 
 ## Game startup
 
@@ -55,11 +55,14 @@ If you want to add in a confirmation box when players hit the back button while 
 Once the game quits, the launcher will automatically go back to the launcher.
 
 ## Folder Structure
+
 The easiest way to make sure your game gets recognized properly is by making a user account and uploading it to the [Winnitron Network](http://network.winnitron.com) and making sure the game has an executable and at least one screenshot.
 
 One common gotcha right now is that the game cannot be in a folder inside the zip: your executable etc must be at the root/top directory of the zip. e.g.:
 
 ![example folder structure](http://i.imgur.com/stxDOqR.png)
+
+Don't worry; [we'll fix this someday](https://github.com/winnitron/winnitron_reborn/issues/116) 😅
 
 ### For Locally Managed Winnitron
 
