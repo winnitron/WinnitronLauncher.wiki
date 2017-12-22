@@ -2,7 +2,7 @@
 
 **Note: this feature is only supported in Launcher version >= 2.1.0** If your cabinet is still running v2.0, [you'll have to upgrade.](https://github.com/winnitron/winnitronlauncher/releases)
 
-By default, the Launcher is expecting your controls to map to the default keys:
+By default, the Launcher is expecting your controls to map to these keys:
 
 | Player   | Movement      | Button 1   | Button 2   |
 |----------|---------------|------------|------------|
