@@ -4,6 +4,8 @@
 
 [Installing the Winnitron Launcher](https://github.com/winnitron/WinnitronLauncher/wiki/Installing-the-Winnitron-Launcher)
 
+[Configuring & Customizing your Winnitron](https://github.com/winnitron/WinnitronLauncher/wiki/Configuring-&-Customizing-your-Winnitron)
+
 [Managing your Games](https://github.com/winnitron/WinnitronLauncher/wiki/Managing-Your-Games)
 
 * Using the Launcher Locally
