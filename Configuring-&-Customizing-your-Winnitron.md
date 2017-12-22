@@ -52,7 +52,7 @@ Put pngs in `WINNITRON_UserData/Attract`. Template to match existing ones [here]
 
 ## Jukebox
 
-Put ogg files in `WINNITRON_UserData/Music`
+Put ogg files in `WINNITRON_UserData/Music` [But we have some music for you right here, if you want.](https://s3-us-west-2.amazonaws.com/winnitron/winnitron_jukebox.zip)
 
 ## Logging options
 
