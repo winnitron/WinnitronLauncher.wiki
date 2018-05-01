@@ -48,7 +48,10 @@ Games can also specify their own key maps; the translation between the games' ke
 
 ## Attract screens
 
-Put pngs in `WINNITRON_UserData/Attract`. Template to match existing ones [here](https://github.com/winnitron/WinnitronLauncher/blob/master/Assets/Attract/_TEMPLATE.psd).
+Put pngs, mp4s, or txt files in `WINNITRON_UserData/Attract`. [Template to match existing pngs here](https://github.com/winnitron/WinnitronLauncher/blob/master/Assets/Attract/_TEMPLATE.psd).
+
+Only pngs are supported pre-v2.3.0.
+
 
 ## Jukebox
 
