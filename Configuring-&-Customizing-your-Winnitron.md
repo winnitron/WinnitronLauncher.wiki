@@ -1,6 +1,6 @@
 ## Custom intro and background videos
 
-****Note: this feature is only supported in Launcher version >= 2.3.0** [Newer versions are available and backwards-compatible.](https://github.com/winnitron/winnitronlauncher/releases)
+**Note: this feature is only supported in Launcher version >= 2.3.0** [Newer versions are available and backwards-compatible.](https://github.com/winnitron/winnitronlauncher/releases)
 
 Simple: the Launcher looks for `intro.mp4` and `background.mp4` in the `WINNITRON_UserData/Attract` folder. Just replace the defaults and you're good to go.
 
