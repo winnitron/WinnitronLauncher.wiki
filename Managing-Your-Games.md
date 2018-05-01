@@ -12,7 +12,21 @@ To use the Winnitron launcher locally, you just need to have the proper folder s
 
 ### Adding a Playlist
 
-To make a new playlist, just add a folder under your playlists folder (the default is `WINNITRON_UserData > Playlists`). The Launcher's sync will ignore any playlist folders that begin with an underscore, so for example:
+To make a new playlist, just add a folder under your playlists folder (the default is `WINNITRON_UserData/Playlists`).
+
+**As of v2.3.0**, each playlist folder contains a `winnitron_metadata.json` file that the Launcher reads for playlist info. For playlists read from the Network, this is automatically written, but for local-only playlists you'll have to add it yourself. Fortunately it's short:
+
+```javascript
+{
+  "local": "true" // THIS IS THE IMPORTANT PART
+  "title": "Awesome Games Made Right Here!",
+  "description": "Don't you want to play these sweet games? (Hint: yes)",
+  "slug": "awesome-games", // this has to match the playlist folder name!
+}
+```
+
+
+Alternatively (or if you're running v2.2.0 or earlier) The Launcher's sync will ignore any playlist folders that begin with an underscore, so for example:
 
 ```
 WINNITRON_UserData
@@ -23,6 +37,8 @@ WINNITRON_UserData
       Another Game
       Yet Another Game
 ```
+
+
 
 ### Adding a Game
 
