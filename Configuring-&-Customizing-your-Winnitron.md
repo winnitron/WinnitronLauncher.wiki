@@ -1,6 +1,13 @@
+## Custom intro and background videos
+
+****Note: this feature is only supported in Launcher version >= 2.3.0** [Newer versions are available and backwards-compatible.](https://github.com/winnitron/winnitronlauncher/releases)
+
+Simple: the Launcher looks for `intro.mp4` and `background.mp4` in the `WINNITRON_UserData/Attract` folder. Just replace the defaults and you're good to go.
+
+
 ## Customizing key bindings
 
-**Note: this feature is only supported in Launcher version >= 2.1.0** If your cabinet is still running v2.0, [you'll have to upgrade.](https://github.com/winnitron/winnitronlauncher/releases)
+**Note: this feature is only supported in Launcher version >= 2.1.0** [Newer versions are available and backwards-compatible.](https://github.com/winnitron/winnitronlauncher/releases)
 
 By default, the Launcher is expecting your controls to map to these keys:
 
