@@ -26,7 +26,7 @@ To make a new playlist, just add a folder under your playlists folder (the defau
 ```
 
 
-Alternatively (or if you're running v2.2.0 or earlier) The Launcher's sync will ignore any playlist folders that begin with an underscore, so for example:
+Alternatively (or if you're running v2.2.0 or earlier), the Launcher's sync will ignore any playlist folders that begin with an underscore, so for example:
 
 ```
 WINNITRON_UserData
