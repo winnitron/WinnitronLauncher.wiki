@@ -49,9 +49,9 @@ Any modern decent computer should be able to handle the Launcher or any of the i
 
 ## Control Parts
 
-We get our parts from [Ultimarc](http://www.ultimarc.com).  You'll for sure need to get an [iPAC](https://www.ultimarc.com/ipac1.html) -- which is a USB device that sends arcade inputs as keyboard controls to the computer -- a couple arcade sticks, and buttons.
+We get our parts from [Ultimarc](http://www.ultimarc.com).  We strongly recommend the [iPac2](https://amzn.to/2NsNS8g) -- which is a USB device that sends arcade inputs as keyboard controls to the computer -- a couple arcade sticks, and buttons.
 
-Our new Winnitron control scheme is be more flexible than it was, as it supports 2-4 players now with the launcher using a "legacy" controls mode for games that have been made for the old Winnitron keyboard layout.
+The Winnitron control scheme supports up to 4 players.
 
 ### Winnitron control requirements
 
