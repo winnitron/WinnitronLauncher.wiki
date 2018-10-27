@@ -57,6 +57,10 @@ To add a game, just make a folder within a playlist folder with at least one ima
 }
 ```
 
+### Removing a Game from a Playlist
+
+To remove a game from a playlist, simply delete the folder containing the game and the next time you run the launcher it should update the playlist accordingly.
+
 ## Using the Winnitron Network
 
 This is where the magic happens.  Go sign up for an account at [network.winnitron.com](http://network.winnitron.com) and request a builder's account by contacting us (info in the wiki footer).
