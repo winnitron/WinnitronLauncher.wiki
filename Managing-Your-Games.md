@@ -18,10 +18,10 @@ To make a new playlist, just add a folder under your playlists folder (the defau
 
 ```javascript
 {
-  "local": "true" // THIS IS THE IMPORTANT PART
+  "local": "true", // THIS IS THE IMPORTANT PART
   "title": "Awesome Games Made Right Here!",
   "description": "Don't you want to play these sweet games? (Hint: yes)",
-  "slug": "awesome-games", // this has to match the playlist folder name!
+  "slug": "awesome-games" // this has to match the playlist folder name!
 }
 ```
 
