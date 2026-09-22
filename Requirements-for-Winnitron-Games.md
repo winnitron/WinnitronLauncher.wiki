@@ -31,6 +31,9 @@ Each player on a Winnitron gets a joystick and two buttons (if you need more but
 | 3        | IJKL          | G          | H          |
 | 4        | Numpad 8456   | Numpad 1   | Numpad 2   |
 
+### Keyboard testing gotchas
+
+Note that many keyboards lack a high enough [key rollover](https://en.wikipedia.org/wiki/Key_rollover) or suffer from [ghosting](https://en.wikipedia.org/wiki/Key_rollover#Ghosting) which might cause hiccups for testing. You can test your keyboard for these issues using an online tester (e.g. https://mechanicalkeyboard.net/tools/nkro-test/).
 
 ## Back Button
 
