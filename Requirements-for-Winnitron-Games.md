@@ -35,6 +35,8 @@ Each player on a Winnitron gets a joystick and two buttons (if you need more but
 
 Note that many keyboards lack a high enough [key rollover](https://en.wikipedia.org/wiki/Key_rollover) or suffer from [ghosting](https://en.wikipedia.org/wiki/Key_rollover#Ghosting) which might cause hiccups for testing. You can test your keyboard for these issues using an online tester (e.g. https://mechanicalkeyboard.net/tools/nkro-test/).
 
+If your keyboard has these issues (or you just want inputs that feel more similar to arcade controls), you could add gamepad inputs for each player as alternate controls (for example, using Godot's [input actions](https://docs.godotengine.org/en/stable/tutorials/inputs/input_examples.html#capturing-actions)).
+
 ## Back Button
 
 The Winnitron Launcher uses a back button instead of a home button, each press of the back button bringing the players out of the game they're playing and closer to the main Winnitron Launcher Menu.
